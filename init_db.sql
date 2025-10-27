@@ -1,9 +1,5 @@
-CREATE TABLE IF NOT EXISTS users (
+CREATE TABLE IF NOT EXISTS messages (
     id SERIAL PRIMARY KEY,
-    name VARCHAR(100) NOT NULL
+    text TEXT NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT NOW()
 );
-
-INSERT INTO users (name) VALUES
-('Ivan'),
-('Maria'),
-('Alex');
